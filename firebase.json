@@ -1,0 +1,30 @@
+{
+  "flutter": {
+    "platforms": {
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "javelin-13805",
+          "configurations": {
+            "android": "1:1048931328810:android:e9b35c9f6e941721c2b453",
+            "web": "1:1048931328810:web:c218ce9e3cd6dc13c2b453"
+          }
+        }
+      },
+      "android": {
+        "default": {
+          "projectId": "javelin-13805",
+          "appId": "1:1048931328810:android:e9b35c9f6e941721c2b453",
+          "fileOutput": "android/app/google-services.json"
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
